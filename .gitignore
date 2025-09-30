@@ -1,0 +1,13 @@
+.pio
+.vscode/*
+
+# Ignore all temporary web compiler files
+/**/node_modules
+/**/package-lock.json
+/**/build
+/**/src_files.h
+
+# Ignore all python and .env files
+.env
+.temp
+**/__pycache__
